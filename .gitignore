@@ -1,0 +1,17 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+
+# Node / React (Vite)
+node_modules/
+dist/
+.env
+.env.local
+
+# OS / Editor
+.vscode/
+.DS_Store
